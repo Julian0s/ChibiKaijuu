@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter create:*)",
+      "Read(C:\\Users\\alexa\\Downloads/**)",
+      "Read(C:\\Users\\alexa\\Downloads/**)",
+      "Read(C:\\Users\\alexa\\Downloads/**)",
+      "Bash(mkdir:*)",
+      "Bash(copy:*)",
+      "Read(C:\\Users\\alexa\\Downloads/**)",
+      "Bash(flutter run:*)",
+      "Bash(git remote add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

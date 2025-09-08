@@ -1,0 +1,185 @@
+Analyzing ChibiKaijuu...                                        
+
+warning - The member 'emit' can only be used within 'package:bloc/src/bloc.dart' or a test - lib\app\blocs\kaijuu_bloc.dart:778:11 - invalid_use_of_visible_for_testing_member
+   info - The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\app\chibi_kaijuu_app.dart:2:8 - unnecessary_import
+warning - Unused import: 'package:flame/game.dart' - lib\app\chibi_kaijuu_app.dart:4:8 - unused_import
+warning - Unused import: '../config/game_config.dart' - lib\app\chibi_kaijuu_app.dart:5:8 - unused_import
+  error - The argument type 'int' can't be assigned to the parameter type 'double'.  - lib\domain\behaviors\attribute_decay_behavior.dart:42:46 - argument_type_not_assignable
+  error - The argument type 'int' can't be assigned to the parameter type 'double'.  - lib\domain\behaviors\attribute_decay_behavior.dart:43:43 - argument_type_not_assignable
+  error - The argument type 'int' can't be assigned to the parameter type 'double'.  - lib\domain\behaviors\attribute_decay_behavior.dart:44:47 - argument_type_not_assignable
+  error - The argument type 'int' can't be assigned to the parameter type 'double'.  - lib\domain\behaviors\attribute_decay_behavior.dart:45:46 - argument_type_not_assignable
+   info - Unnecessary braces in a string interpolation - lib\domain\behaviors\attribute_decay_behavior.dart:48:37 - unnecessary_brace_in_string_interps
+   info - Unnecessary braces in a string interpolation - lib\domain\behaviors\attribute_decay_behavior.dart:48:64 - unnecessary_brace_in_string_interps
+  error - The getter 'attributeDecayRate' isn't defined for the type 'GameConfig' - lib\domain\behaviors\attribute_decay_behavior.dart:55:35 - undefined_getter
+  error - Undefined name 'KaijuuState' - lib\domain\behaviors\attribute_decay_behavior.dart:113:29 - undefined_identifier
+  error - Undefined name 'KaijuuState' - lib\domain\behaviors\autonomous_action_behavior.dart:262:28 - undefined_identifier
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\behaviors\base_behavior.dart:6:52 - deprecated_member_use
+  error - The name 'KaijuuLoaded' isn't defined, so it can't be used in an 'is' expression - lib\domain\behaviors\base_behavior.dart:64:39 - type_test_with_undefined_name
+  error - The name 'KaijuuLoaded' isn't a type, so it can't be used in an 'as' expression - lib\domain\behaviors\base_behavior.dart:65:29 - cast_to_non_type
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\behaviors\behavior_manager.dart:14:46 - deprecated_member_use
+warning - The value of the field '_lastEvolutionCheck' isn't used - lib\domain\behaviors\evolution_behavior.dart:19:13 - unused_field
+  error - Undefined name 'KaijuuState' - lib\domain\behaviors\evolution_behavior.dart:25:51 - undefined_identifier
+  error - The getter 'evolutionLevelJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:81:39 - undefined_getter
+  error - The getter 'evolutionAffectionJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:82:43 - undefined_getter
+  error - The getter 'evolutionLevelAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:88:39 - undefined_getter
+  error - The getter 'evolutionAffectionAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:89:43 - undefined_getter
+  error - The getter 'evolutionLevelRare' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:96:39 - undefined_getter
+  error - The getter 'evolutionAffectionRare' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:97:43 - undefined_getter
+  error - The getter 'evolutionLevelLegendary' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:105:39 - undefined_getter
+  error - The getter 'evolutionAffectionLegendary' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:106:43 - undefined_getter
+  error - The getter 'evolutionAffectionLegendary' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:158:43 - undefined_getter
+  error - The getter 'evolutionAffectionRare' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:164:43 - undefined_getter
+  error - The getter 'evolutionLevelLegendary' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:178:39 - undefined_getter
+warning - The operand can't be 'null', so the condition is always 'false' - lib\domain\behaviors\evolution_behavior.dart:186:61 - unnecessary_null_comparison
+warning - The operand can't be 'null', so the condition is always 'true' - lib\domain\behaviors\evolution_behavior.dart:197:21 - unnecessary_null_comparison
+  error - The type 'EvolutionStage' is not exhaustively matched by the switch cases since it doesn't match 'EvolutionStage.baby' - lib\domain\behaviors\evolution_behavior.dart:221:5 - non_exhaustive_switch_statement
+  error - The getter 'evolutionLevelJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:223:48 - undefined_getter
+  error - The getter 'evolutionLevelJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:224:46 - undefined_getter
+  error - The getter 'evolutionAffectionJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:225:52 - undefined_getter
+  error - The getter 'evolutionAffectionJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:226:50 - undefined_getter
+  error - The getter 'evolutionLevelAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:233:48 - undefined_getter
+  error - The getter 'evolutionLevelAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:234:46 - undefined_getter
+  error - The getter 'evolutionAffectionAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:235:52 - undefined_getter
+  error - The getter 'evolutionAffectionAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:236:50 - undefined_getter
+  error - The type 'EvolutionStage' is not exhaustively matched by the switch cases since it doesn't match 'EvolutionStage.baby' - lib\domain\behaviors\evolution_behavior.dart:279:5 - non_exhaustive_switch_statement
+  error - The getter 'evolutionLevelJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:281:52 - undefined_getter
+  error - The getter 'evolutionAffectionJuvenile' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:282:45 - undefined_getter
+  error - The getter 'evolutionLevelAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:287:52 - undefined_getter
+  error - The getter 'evolutionAffectionAdult' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:288:45 - undefined_getter
+  error - The getter 'evolutionLevelRare' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:294:52 - undefined_getter
+  error - The getter 'evolutionAffectionRare' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:295:45 - undefined_getter
+  error - The getter 'evolutionLevelLegendary' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:302:52 - undefined_getter
+  error - The getter 'evolutionAffectionLegendary' isn't defined for the type 'GameConfig' - lib\domain\behaviors\evolution_behavior.dart:303:45 - undefined_getter
+   info - Unnecessary braces in a string interpolation - lib\domain\behaviors\idle_coin_behavior.dart:42:24 - unnecessary_brace_in_string_interps
+   info - Unnecessary braces in a string interpolation - lib\domain\behaviors\idle_coin_behavior.dart:42:54 - unnecessary_brace_in_string_interps
+  error - Undefined name 'KaijuuState' - lib\domain\behaviors\mood_monitor_behavior.dart:146:25 - undefined_identifier
+  error - Undefined name 'KaijuuState' - lib\domain\behaviors\mood_monitor_behavior.dart:154:25 - undefined_identifier
+  error - Can't have modifier 'static' here - lib\domain\behaviors\mood_monitor_behavior.dart:177:5 - extraneous_modifier
+   info - The local variable '_lastReportedMood' starts with an underscore - lib\domain\behaviors\mood_monitor_behavior.dart:177:20 - no_leading_underscores_for_local_identifiers
+warning - The operand must be 'null', so the condition is always 'true' - lib\domain\behaviors\mood_monitor_behavior.dart:179:9 - unnecessary_null_comparison
+warning - The '!' will have no effect because the receiver can't be null - lib\domain\behaviors\mood_monitor_behavior.dart:180:34 - unnecessary_non_null_assertion
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\components\background_component.dart:8:50 - deprecated_member_use
+  error - The getter 'envBackgroundLayer' isn't defined for the type 'Constants' - lib\domain\components\background_component.dart:41:19 - undefined_getter
+  error - The getter 'envMidgroundLayer' isn't defined for the type 'Constants' - lib\domain\components\background_component.dart:42:19 - undefined_getter
+  error - The getter 'envForegroundLayer' isn't defined for the type 'Constants' - lib\domain\components\background_component.dart:43:19 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\background_component.dart:89:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\background_component.dart:203:64 - deprecated_member_use
+  error - The method 'sin' isn't defined for the type 'double' - lib\domain\components\background_component.dart:210:48 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\background_component.dart:285:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\background_component.dart:288:53 - deprecated_member_use
+  error - The getter 'darkGrey' isn't defined for the type 'Colors' - lib\domain\components\background_component.dart:291:48 - undefined_getter
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\components\effects\particle_effect_component.dart:8:54 - deprecated_member_use
+  error - Undefined name 'position' - lib\domain\components\effects\particle_effect_component.dart:33:5 - undefined_identifier
+  error - The getter 'golden' isn't defined for the type 'Colors' - lib\domain\components\effects\particle_effect_component.dart:151:23 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\effects\particle_effect_component.dart:255:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\effects\particle_effect_component.dart:275:27 - deprecated_member_use
+  error - The getter 'golden' isn't defined for the type 'Colors' - lib\domain\components\effects\particle_effect_component.dart:368:23 - undefined_getter
+  error - The getter 'rainbow' isn't defined for the type 'Colors' - lib\domain\components\effects\particle_effect_component.dart:374:23 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\effects\particle_effect_component.dart:430:23 - deprecated_member_use
+  error - Target of URI doesn't exist: '../blocs/kaijuu_bloc.dart' - lib\domain\components\gacha_machine_component.dart:9:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../blocs/kaijuu_event.dart' - lib\domain\components\gacha_machine_component.dart:10:8 - uri_does_not_exist
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\components\gacha_machine_component.dart:14:58 - deprecated_member_use
+  error - The getter 'gachaMachineWidth' isn't defined for the type 'GameConfig' - lib\domain\components\gacha_machine_component.dart:39:31 - undefined_getter
+  error - The getter 'gachaMachineHeight' isn't defined for the type 'GameConfig' - lib\domain\components\gacha_machine_component.dart:39:61 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\gacha_machine_component.dart:74:34 - deprecated_member_use
+  error - The getter 'golden' isn't defined for the type 'Colors' - lib\domain\components\gacha_machine_component.dart:234:21 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\gacha_machine_component.dart:400:53 - deprecated_member_use
+  error - The getter 'golden' isn't defined for the type 'Colors' - lib\domain\components\gacha_machine_component.dart:424:28 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\gacha_machine_component.dart:460:32 - deprecated_member_use
+  error - The getter 'golden' isn't defined for the type 'Colors' - lib\domain\components\gacha_machine_component.dart:518:23 - undefined_getter
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\components\kaijuu_component.dart:15:28 - deprecated_member_use
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\components\kaijuu_component.dart:21:10 - deprecated_member_use
+  error - The name 'Currency' isn't a class - lib\domain\components\kaijuu_component.dart:171:23 - creation_with_non_type
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\kaijuu_component.dart:210:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\kaijuu_component.dart:213:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\kaijuu_component.dart:216:61 - deprecated_member_use
+  error - The getter 'kaijuuBloc' isn't defined for the type 'FlameGame<World>' - lib\domain\components\kaijuu_component.dart:234:14 - undefined_getter
+  error - The getter 'kaijuuBloc' isn't defined for the type 'FlameGame<World>' - lib\domain\components\kaijuu_component.dart:235:12 - undefined_getter
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\components\platform_component.dart:9:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\platform_component.dart:65:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\platform_component.dart:71:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\platform_component.dart:100:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\platform_component.dart:203:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\platform_component.dart:226:43 - deprecated_member_use
+  error - The getter 'dt' isn't defined for the type 'Component' - lib\domain\components\platform_component.dart:263:40 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\platform_component.dart:281:55 - deprecated_member_use
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\domain\components\shadow_component.dart:7:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\shadow_component.dart:28:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\shadow_component.dart:53:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\shadow_component.dart:72:32 - deprecated_member_use
+warning - The value of the local variable 'glowPaint' isn't used - lib\domain\components\shadow_component.dart:173:15 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\domain\components\shadow_component.dart:174:34 - deprecated_member_use
+warning - Unused import: 'package:flame/events.dart' - lib\game\chibikaijuu_game.dart:4:8 - unused_import
+warning - Unused import: 'package:flame_bloc/flame_bloc.dart' - lib\game\chibikaijuu_game.dart:6:8 - unused_import
+warning - The value of the local variable 'paint' isn't used - lib\game\chibikaijuu_game.dart:150:11 - unused_local_variable
+warning - Unused import: '../../config/game_config.dart' - lib\game\world\game_world.dart:5:8 - unused_import
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\game\world\game_world.dart:12:36 - deprecated_member_use
+   info - 'HasGameRef' is deprecated and shouldn't be used. Use HasGameReference instead. This mixin will be removed in a future version of Flame - lib\game\world\scenes\base_scene.dart:7:57 - deprecated_member_use
+   info - Unnecessary braces in a string interpolation - lib\game\world\scenes\base_scene.dart:26:10 - unnecessary_brace_in_string_interps
+   info - Unnecessary braces in a string interpolation - lib\game\world\scenes\base_scene.dart:36:10 - unnecessary_brace_in_string_interps
+   info - Unnecessary braces in a string interpolation - lib\game\world\scenes\base_scene.dart:42:10 - unnecessary_brace_in_string_interps
+warning - Unnecessary cast - lib\game\world\scenes\base_scene.dart:75:24 - unnecessary_cast
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\game\world\scenes\base_scene.dart:76:35 - deprecated_member_use
+   info - The member 'isLoaded' overrides an inherited member but isn't annotated with '@override' - lib\game\world\scenes\base_scene.dart:116:12 - annotate_overrides
+   info - Unnecessary braces in a string interpolation - lib\game\world\scenes\base_scene.dart:126:10 - unnecessary_brace_in_string_interps
+warning - Unnecessary cast - lib\game\world\scenes\city_scene.dart:96:27 - unnecessary_cast
+warning - Unnecessary cast - lib\game\world\scenes\city_scene.dart:96:53 - unnecessary_cast
+warning - Unnecessary cast - lib\game\world\scenes\city_scene.dart:97:23 - unnecessary_cast
+warning - Unnecessary cast - lib\game\world\scenes\city_scene.dart:97:53 - unnecessary_cast
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\game\world\scenes\city_scene.dart:121:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\game\world\scenes\city_scene.dart:163:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\game\world\scenes\city_scene.dart:171:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\game\world\scenes\city_scene.dart:207:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\game\world\scenes\habitat_scene.dart:156:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\game\world\scenes\habitat_scene.dart:222:32 - deprecated_member_use
+  error - The getter 'gameRef' isn't defined for the type 'FlameGame<World>' - lib\game\world\scenes\habitat_scene.dart:272:29 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\loading_overlay.dart:151:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\loading_overlay.dart:198:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\loading_overlay.dart:296:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\loading_overlay.dart:318:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\loading_overlay.dart:340:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\main_hud_overlay.dart:87:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\main_hud_overlay.dart:96:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\main_hud_overlay.dart:105:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\main_hud_overlay.dart:185:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\main_hud_overlay.dart:245:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\main_hud_overlay.dart:303:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\overlays\main_hud_overlay.dart:392:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\game_screen.dart:125:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\game_screen.dart:167:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\game_screen.dart:239:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\game_screen.dart:275:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\game_screen.dart:307:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\game_screen.dart:350:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\game_screen.dart:393:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:100:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:101:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:107:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:114:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:128:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:135:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:145:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:208:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\action_button.dart:221:55 - deprecated_member_use
+   info - Use a 'SizedBox' to add whitespace to a layout - lib\presentation\widgets\action_button.dart:272:16 - sized_box_for_whitespace
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\attribute_bar.dart:31:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\attribute_bar.dart:86:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\attribute_bar.dart:94:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\attribute_bar.dart:114:84 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\attribute_bar.dart:183:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\currency_display.dart:20:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\currency_display.dart:23:31 - deprecated_member_use
+  error - The getter 'premiumCurrency' isn't defined for the type 'Currency' - lib\presentation\widgets\currency_display.dart:108:22 - undefined_getter
+  error - The getter 'premiumCurrency' isn't defined for the type 'Currency' - lib\presentation\widgets\currency_display.dart:120:42 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\currency_display.dart:227:37 - deprecated_member_use
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:13:28 - undefined_identifier
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:47:31 - undefined_identifier
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:58:34 - undefined_identifier
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:69:34 - undefined_identifier
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:81:36 - undefined_identifier
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:86:33 - undefined_identifier
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:192:29 - undefined_identifier
+  error - Undefined name 'KaijuuState' - test\models\kaijuu_test.dart:207:34 - undefined_identifier
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+181 issues found. (ran in 5.7s)
